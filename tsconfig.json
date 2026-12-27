@@ -1,0 +1,18 @@
+{
+	"compilerOptions": {
+		"target": "esnext",
+		"module": "esnext",
+		"moduleResolution": "bundler",
+		"allowSyntheticDefaultImports": true,
+		"verbatimModuleSyntax": true,
+		"jsx": "preserve",
+		"jsxImportSource": "@solidjs/web",
+		"skipLibCheck": true,
+		"lib": ["DOM", "DOM.Iterable", "ESNext"],
+		"strict": false,
+		"paths": {
+			"@/*": ["./src/*"]
+		}
+	},
+	"include": ["src/**/*", "rolldown.config.ts", "solid.ts"]
+}
