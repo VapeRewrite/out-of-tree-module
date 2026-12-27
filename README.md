@@ -1,8 +1,9 @@
 # Vape Rewrite out-of-tree game module template
 
 > [!WARNING]
-> If you're using this template on GitHub,
-> rename `.forgejo` to `.github` (or just copy `.forgejo/workflows` into `.github/workflows`).
+> If you're using this on GitHub,
+> you should rename `.forgejo` to `.github` (or move `.forgejo/workflows` to `.github/workflows`).
+> Otherwise, CI will not run.
 
 A minimal standalone Vape Rewrite game module. It uses the published
 `@vape-rewrite/core`, `@vape-rewrite/ui`, and `@vape-rewrite/ui-api` packages
